@@ -1,0 +1,111 @@
+Save this as `index.html`, then open it in a browser. It’s a simple portfolio page based on the attachment:
+
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snehanjali N Gutti | Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font: 16px/1.6 system-ui, sans-serif;
+      color: #203b2b;
+      background: #f7f3e9;
+    }
+    main {
+      max-width: 700px;
+      margin: 10vh auto;
+      padding: 36px;
+      text-align: center;
+      background: #fffdf7;
+      border: 1px solid #dce5d2;
+      border-radius: 24px;
+    }
+    h1 { font-family: Georgia, serif; }
+    button {
+      padding: 11px 20px;
+      border: 0;
+      border-radius: 999px;
+      color: white;
+      background: #315b3d;
+      font: inherit;
+      cursor: pointer;
+    }
+    #resume { margin-top: 28px; text-align: left; }
+    #resume h2 { color: #315b3d; }
+    [hidden] { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <section id="home">
+      <h1>Snehanjali N Gutti</h1>
+      <p>Computer Science and Engineering Student</p>
+      <p>Learning, building and exploring practical technology solutions.</p>
+      <button id="show-resume">View Resume</button>
+    </section>
+
+    <section id="resume" hidden>
+      <button id="back">← Home</button>
+      <h1>Snehanjali N Gutti</h1>
+      <p>
+        Computer Science and Engineering Student<br>
+        Belagavi, Karnataka<br>
+        <a href="tel:+917011482608">+91 70114 82608</a> ·
+        <a href="mailto:snehagutti07@gmail.com">snehagutti07@gmail.com</a>
+      </p>
+
+      <h2>About Me</h2>
+      <p>
+        I am a third-year Computer Science and Engineering student interested
+        in using technology to solve everyday problems. I have basic knowledge
+        of Python, Java and web development.
+      </p>
+
+      <h2>Education</h2>
+      <ul>
+        <li>B.E. in Computer Science and Engineering — Maratha Mandal Engineering College</li>
+        <li>12th Standard (PUC) — 87.83%</li>
+        <li>10th Standard — 96.48%</li>
+      </ul>
+
+      <h2>Technical Skills</h2>
+      <ul>
+        <li>Python, Java</li>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Basic database concepts</li>
+      </ul>
+
+      <h2>Academic Projects</h2>
+      <p><strong>AI-Powered Healthcare Assistant</strong><br>
+        A student project for symptom guidance, report understanding and medicine reminders.
+      </p>
+      <p><strong>Emergency Vehicle Traffic Priority System</strong><br>
+        A smart-city demonstration prototype with distance-based alerts.
+      </p>
+
+      <h2>Interests</h2>
+      <p>Web development, software development and applications of artificial intelligence.</p>
+    </section>
+  </main>
+
+  <script>
+    const home = document.getElementById("home");
+    const resume = document.getElementById("resume");
+
+    document.getElementById("show-resume").addEventListener("click", () => {
+      home.hidden = true;
+      resume.hidden = false;
+    });
+
+    document.getElementById("back").addEventListener("click", () => {
+      resume.hidden = true;
+      home.hidden = false;
+    });
+  </script>
+</body>
+</html>
+```
